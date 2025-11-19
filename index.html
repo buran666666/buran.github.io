@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>buran666666/funny-prize · GitHub</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+      color: #24292e;
+    }
+    header {
+      background: #24292e;
+      color: white;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .repo-path {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .btn {
+      background: #2ea44f;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .btn:hover {
+      background: #2c974b;
+    }
+    .content {
+      padding: 20px 32px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .readme {
+      border: 1px solid #e1e4e8;
+      padding: 16px;
+      border-radius: 6px;
+      background: #f6f8fa;
+      line-height: 1.5;
+    }
+    #popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.9);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+    #popup img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 8px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="repo-path">buran666666/funny-prize</div>
+  <button class="btn" onclick="showImage()">Code</button>
+  <button class="btn" onclick="showImage()">Download ZIP</button>
+</header>
+
+<div class="content">
+  <div class="readme">
+    <h3>About this repository</h3>
+    <p>🎉 恭喜你发现了一个隐藏彩蛋！点击上方任意按钮领取你的专属惊喜～</p>
+    <p><em>Last commit: just now by buran666666</em></p>
+  </div>
+</div>
+
+<div id="popup" onclick="hideImage()">
+  <img src="https://i.ibb.co/twsrB6t0/Ciallo.jpg" alt="惊喜彩蛋">
+</div>
+
+<script>
+  function showImage() {
+    document.getElementById('popup').style.display = 'flex';
+  }
+  function hideImage() {
+    document.getElementById('popup').style.display = 'none';
+  }
+</script>
+
+</body>
+</html>
